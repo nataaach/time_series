@@ -1,0 +1,6 @@
+﻿Метод,Total_MAE,Total_RMSE,Total_MAPE_%,Regions_Mean_MAE,Regions_Mean_RMSE,Regions_Mean_MAPE_%
+Reconciliation (OLS),4651.1,5055.2,1.55,613.1,707.4,4.8
+Reconciliation (WLSS),6223.3,6546.9,2.09,623.1,716.7,4.88
+Bottom-Up,7926.4,8245.2,2.67,639.3,734.4,5.04
+Middle-Out (3-lvl),4993.4,5372.6,1.66,1646.1,1712.8,16.32
+Top-Down (AHP),4520.1,4936.3,1.5,2229.0,2260.8,21.53
